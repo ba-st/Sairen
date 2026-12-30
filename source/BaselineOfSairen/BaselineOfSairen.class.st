@@ -32,27 +32,29 @@ BaselineOfSairen >> projectClass [
 { #category : 'baselines' }
 BaselineOfSairen >> setUpDependencies: spec [
 
-	spec
-		baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v8' ];
-		project: 'Buoy-Deployment' copyFrom: 'Buoy' with: [ spec loads: 'Deployment' ].
-	spec
-		baseline: 'ZincHTTPComponents' with: [ spec repository: 'github://svenvc/zinc' ];
-		project: 'Zinc-Core' copyFrom: 'ZincHTTPComponents' with: [ spec loads: 'Core' ].
-	spec
-		baseline: 'NeoJSON' with: [ spec repository: 'github://ba-st-dependencies/NeoJSON:v20' ];
-		project: 'NeoJSON-Deployment' copyFrom: 'NeoJSON' with: [ spec loads: 'Deployment' ].
-	spec
-		baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v15' ];
-		project: 'Willow-Deployment' copyFrom: 'Willow' with: [ spec loads: 'Deployment' ];
-		project: 'Willow-SUnit' copyFrom: 'Willow' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
-	spec
-		baseline: 'WillowBootstrap' with: [ spec repository: 'github://ba-st/Willow-Bootstrap:v14' ];
-		project: 'Willow-Bootstrap-Deployment'
-		copyFrom: 'WillowBootstrap'
-		with: [ spec loads: 'Deployment' ].
-	spec
-		baseline: 'WillowSpinKit' with: [ spec repository: 'github://ba-st/Willow-SpinKit:v10' ];
-		project: 'Willow-SpinKit-Deployment' copyFrom: 'WillowSpinKit' with: [ spec loads: 'Deployment' ]
+  spec
+    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v9' ];
+    project: 'Buoy-Deployment' copyFrom: 'Buoy' with: [ spec loads: 'Deployment' ].
+  spec
+    baseline: 'ZincHTTPComponents' with: [ spec repository: 'github://svenvc/zinc' ];
+    project: 'Zinc-Core' copyFrom: 'ZincHTTPComponents' with: [ spec loads: 'Core' ].
+  spec
+    baseline: 'NeoJSON' with: [ spec repository: 'github://ba-st-dependencies/NeoJSON:v21' ];
+    project: 'NeoJSON-Deployment' copyFrom: 'NeoJSON' with: [ spec loads: 'Deployment' ].
+  spec
+    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v17' ];
+    project: 'Willow-Deployment' copyFrom: 'Willow' with: [ spec loads: 'Deployment' ];
+    project: 'Willow-SUnit' copyFrom: 'Willow' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
+  spec
+    baseline: 'WillowBootstrap' with: [ spec repository: 'github://ba-st/Willow-Bootstrap:v16' ];
+    project: 'Willow-Bootstrap-Deployment'
+    copyFrom: 'WillowBootstrap'
+    with: [ spec loads: 'Deployment' ].
+  spec
+    baseline: 'WillowSpinKit' with: [ spec repository: 'github://ba-st/Willow-SpinKit:v12' ];
+    project: 'Willow-SpinKit-Deployment'
+    copyFrom: 'WillowSpinKit'
+    with: [ spec loads: 'Deployment' ]
 ]
 
 { #category : 'baselines' }
